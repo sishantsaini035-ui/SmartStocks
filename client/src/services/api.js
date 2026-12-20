@@ -1,4 +1,4 @@
-const API_BASE = '/api';
+const API_BASE = import.meta.env.PROD ? 'https://smartstocks-tzvc.onrender.com/api' : '/api';
 
 async function request(endpoint, options = {}) {
   const token = localStorage.getItem('smartstock_token');
